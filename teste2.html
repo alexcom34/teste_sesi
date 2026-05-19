@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    
+</style>
+<body>
+    <div>
+    <form name="Alex">
+        <label for="nome">Nome:</label>
+        <input type="text" name="Nome">
+        <button type="submit" onclick="verificar()">enviar</button>
+    </form>
+    </div>
+
+    <p><i>oi</i></p>
+</body>
+</html>
+<script>
+    
+
+    function verificar(){
+
+        let Nome = document.forms['Alex']['Nome'].value;
+        if(Nome === ""){
+            alert("preencha o campo nome");
+            return false;
+        }else{
+            alert("deu certo");
+            return true;
+        }
+    }
+</script>
